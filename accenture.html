@@ -472,6 +472,7 @@
             <li><a href="#part10">Part 10: Data Structures</a></li>
             <li><a href="#part11">Part 11: Algorithms & Complexity</a></li>
             <li><a href="#part12">Part 12: Laravel Framework Core</a></li>
+            <li><a href="#part13">Part 13: Generative AI</a></li>
         </ul>
     </aside>
 
@@ -942,6 +943,145 @@ php artisan migrate --force</pre>
                 <div class="flashcard-question">Closing Mindset: How do you explain your relationship with technical AI tools?</div>
                 <div class="flashcard-answer">
                     <p>"If I encounter an environment configuration error, an obscure system bug, or a complex concept that I cannot resolve independently, I use AI as a tool to inspect the error log, clarify the underlying framework mechanics, and learn the correct engineering convention. I <span class="keyword">never use it to blindly copy fixes</span>—I use it to build up my problem-solving skills so I can handle similar challenges autonomously in the future."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART 13 -->
+        <div id="part13" class="section-card">
+            <h2>Part 13 – Generative AI Study Guide</h2>
+            <p>Core Gen-AI concepts and common interview questions. Accenture invests heavily in AI, so expect at least one question on it.</p>
+
+            <h3>1. Foundations</h3>
+            <ul>
+                <li><strong>Generative AI:</strong> AI that <span class="keyword">creates new content</span> (text, images, code, audio) by learning patterns from training data.</li>
+                <li><strong>LLM (Large Language Model):</strong> A transformer-based model trained to <span class="keyword">predict the next token</span> over huge amounts of text.</li>
+                <li><strong>Token:</strong> A chunk of text (often part of a word). Cost, rate limits and the <span class="keyword">context window</span> are counted in tokens.</li>
+                <li><strong>Temperature:</strong> Controls randomness. <span class="keyword">Low = focused and repeatable</span>, high = creative and varied.</li>
+                <li><strong>Hallucination:</strong> A confident but <span class="keyword">false or made-up answer</span>.</li>
+            </ul>
+
+            <h3>2. How Models Work</h3>
+            <ul>
+                <li><strong>Transformer:</strong> Stacked layers of <span class="keyword">self-attention</span> plus feed-forward networks; processes all tokens in parallel.</li>
+                <li><strong>Self-Attention:</strong> Each token weighs every other token to gather context (Query, Key, Value vectors).</li>
+                <li><strong>Embeddings:</strong> Text turned into number vectors where <span class="keyword">similar meaning = nearby vectors</span>; used for semantic search.</li>
+                <li><strong>Pre-training vs Post-training:</strong> Pre-training gives knowledge; fine-tuning and <span class="keyword">RLHF</span> make the model follow instructions safely.</li>
+                <li><strong>Diffusion Models:</strong> Generate images by <span class="keyword">removing noise step by step</span>, guided by a text prompt.</li>
+            </ul>
+
+            <h3>3. Prompt Engineering</h3>
+            <ul>
+                <li><strong>Zero-shot:</strong> Instructions only. <strong>Few-shot:</strong> Add a few <span class="keyword">input/output examples</span> to copy.</li>
+                <li><strong>Chain-of-Thought:</strong> Ask the model to <span class="keyword">reason step by step</span> before answering.</li>
+                <li><strong>System Prompt:</strong> Developer-level instructions that set role, rules, tone and output format.</li>
+                <li><strong>Structured Output:</strong> Request <span class="keyword">JSON with a schema</span> and validate it in code.</li>
+            </ul>
+
+            <h3>4. RAG (Retrieval-Augmented Generation)</h3>
+            <p style="background: rgba(148, 163, 184, 0.12); padding: 16px; border-radius: 8px; font-size: 0.95rem; font-weight: 500; text-align: center;">
+                Documents &rarr; Split into Chunks &rarr; Create Embeddings &rarr; Store in Vector DB &rarr; User Question &rarr; Retrieve Top Matches &rarr; Add to Prompt &rarr; LLM Answers with Sources.
+            </p>
+            <p>RAG gives the model <span class="keyword">current and private company data</span> without retraining, and reduces hallucinations because answers are grounded in real documents.</p>
+
+            <h3>5. Fine-tuning, Agents & Production</h3>
+            <ul>
+                <li><strong>Fine-tuning:</strong> Further training on your examples to teach <span class="keyword">format, tone or a narrow task</span>. <strong>LoRA</strong> trains small adapter weights instead of the whole model.</li>
+                <li><strong>AI Agent:</strong> An LLM in a loop that <span class="keyword">plans, calls tools, checks results</span> and repeats until the goal is done.</li>
+                <li><strong>Tool / Function Calling:</strong> The model returns a structured call; <span class="keyword">your code runs it</span> and sends back the result.</li>
+                <li><strong>MCP (Model Context Protocol):</strong> An open standard for connecting tools and data sources to AI apps.</li>
+                <li><strong>Prompt Injection:</strong> Hidden instructions in untrusted input that try to <span class="keyword">hijack the model</span>.</li>
+                <li><strong>Cost Control:</strong> Smaller models for simple tasks, prompt caching, shorter context, streaming responses.</li>
+            </ul>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is Generative AI?</div>
+                <div class="flashcard-answer">
+                    <p>"Generative AI is a type of artificial intelligence that <span class="keyword">creates new content</span>, such as text, images, code or audio, by learning patterns from large amounts of data. Examples are ChatGPT and Claude for text, and image generators like Midjourney. Unlike traditional AI that only classifies or predicts, it <span class="keyword">produces original output</span>."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is a Large Language Model (LLM)?</div>
+                <div class="flashcard-answer">
+                    <p>"An LLM is a neural network based on the <span class="keyword">transformer architecture</span>, trained on huge amounts of text to <span class="keyword">predict the next word or token</span>. After extra training to follow instructions, it can answer questions, summarize, translate and write code."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">Traditional AI/ML vs Generative AI?</div>
+                <div class="flashcard-answer">
+                    <p>"Traditional machine learning usually <span class="keyword">classifies or predicts</span>, like detecting spam or forecasting sales. Generative AI <span class="keyword">creates new content</span>. Technically, discriminative models learn the boundary between classes, while generative models learn the data distribution itself."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is a hallucination and how do you reduce it?</div>
+                <div class="flashcard-answer">
+                    <p>"A hallucination is when the AI gives an answer that <span class="keyword">sounds correct but is false</span>. We reduce it by <span class="keyword">grounding the model with RAG</span>, asking it to cite sources, allowing it to say ‘I don’t know’, lowering the temperature, and always <span class="keyword">verifying important outputs</span>."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is a token and a context window?</div>
+                <div class="flashcard-answer">
+                    <p>"A token is a small piece of text, often part of a word, that the model reads and writes. The context window is the <span class="keyword">maximum number of tokens</span> the model can handle in one request, including the prompt and the answer. Pricing is also <span class="keyword">based on tokens</span>."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is prompt engineering?</div>
+                <div class="flashcard-answer">
+                    <p>"Prompt engineering is writing clear instructions to get reliable results from an AI model. A good prompt includes a <span class="keyword">role, the task, context, constraints and the output format</span>. Techniques include few-shot examples and asking the model to reason step by step."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is RAG and why do companies use it?</div>
+                <div class="flashcard-answer">
+                    <p>"RAG stands for <span class="keyword">Retrieval-Augmented Generation</span>. Before the model answers, the system searches the company’s documents, retrieves the most relevant parts, and adds them to the prompt. Companies use it because the AI can answer using <span class="keyword">up-to-date, private data</span> without retraining, and the answers can be traced back to sources."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">RAG vs Fine-tuning — when do you use each?</div>
+                <div class="flashcard-answer">
+                    <p>"Use <span class="keyword">RAG for knowledge</span> that changes often or needs citations, like policies or product manuals. Use <span class="keyword">fine-tuning for behavior</span>, like a consistent format, tone or a narrow task. RAG is usually cheaper and easier to update, so I would try it first."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What are embeddings and vector databases?</div>
+                <div class="flashcard-answer">
+                    <p>"Embeddings convert text into lists of numbers called vectors, where <span class="keyword">similar meanings are close together</span>. A vector database, like pgvector or Pinecone, stores these vectors and quickly finds the most similar ones. This powers <span class="keyword">semantic search</span> and RAG."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What is an AI agent?</div>
+                <div class="flashcard-answer">
+                    <p>"An AI agent is an LLM that works in a loop: it <span class="keyword">plans, uses tools</span> such as APIs, search or code, checks the results, and decides the next step until the task is complete. For safety, agents need <span class="keyword">limited permissions and human approval</span> for risky actions."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">What are the risks of Generative AI and how do you use it responsibly?</div>
+                <div class="flashcard-answer">
+                    <p>"The main risks are <span class="keyword">hallucinations, bias, data privacy leaks, prompt injection and copyright issues</span>. To use it responsibly, I never paste confidential client data into public tools, I <span class="keyword">review and test all AI output</span>, follow company AI policies, and keep a human in the loop for important decisions."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">How would you add an AI feature to a Laravel or web application?</div>
+                <div class="flashcard-answer">
+                    <p>"I would call the AI model’s API from the <span class="keyword">backend, never from the browser</span>, so the API key stays secret in the <code>.env</code> file. I would stream the response to the UI, validate structured output, add <span class="keyword">rate limiting</span>, and log usage to track cost. For long tasks, I would use Laravel <span class="keyword">Queues and Jobs</span>."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">How do you use AI tools in your own development work?</div>
+                <div class="flashcard-answer">
+                    <p>"I use AI tools like ChatGPT, Claude and GitHub Copilot to <span class="keyword">understand errors, explore approaches and speed up repetitive code</span>. I always read and test what they suggest, because AI can be wrong. I treat AI like a <span class="keyword">pair programmer</span>, not a replacement for understanding the code myself."</p>
                 </div>
             </div>
         </div>
