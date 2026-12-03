@@ -442,6 +442,40 @@
                 gap: 10px;
             }
         }
+        /* Tagalog translations */
+        .tl {
+            margin: 8px 0 16px;
+            padding: 10px 14px;
+            border-left: 3px solid var(--primary);
+            background: rgba(161, 0, 255, 0.06);
+            border-radius: 6px;
+            font-size: 0.95em;
+            color: var(--text);
+        }
+        .tl::before {
+            content: "Tagalog: ";
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+        li .tl, td .tl {
+            display: block;
+            margin: 6px 0 0;
+            padding: 6px 10px;
+        }
+        header .tl {
+            color: #f1f5f9;
+            background: rgba(255, 255, 255, 0.12);
+            border-left-color: #f1f5f9;
+        }
+        header .tl::before { color: #f1f5f9; }
+        .tl-q {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            font-style: italic;
+            color: var(--text-light);
+        }
     </style>
 </head>
 <body>
@@ -482,73 +516,84 @@
         <header>
             <h1>Accenture Entry-Level Tech Track Study Guide</h1>
             <p>Active Recall Framework & Master System Guide for Walk-In & Structured Engineering Applications</p>
+            <p class="tl">Gabay sa active recall para sa walk-in at structured na engineering applications.</p>
         </header>
 
         <!-- PART 1 -->
         <div id="part1" class="section-card">
             <h2>Part 1 – HR Interview Focus</h2>
             <p>Hover or tap over cards to test active recall. Keywords are highlighted to anchor memorization.</p>
+            <p class="tl">I-hover o i-tap ang mga card para subukan ang active recall. Naka-highlight ang mga keyword para madaling matandaan.</p>
             
             <div class="flashcard">
-                <div class="flashcard-question">Tell me about yourself</div>
+                <div class="flashcard-question"><span>Tell me about yourself<span class="tl-q">Ikuwento mo ang tungkol sa sarili mo</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Good day. I am an <span class="keyword">Information Technology graduate</span> and a current <span class="keyword">Master’s student in IT</span>. I have hands-on experience building simple web applications through freelancing, and I also worked as an <span class="keyword">IT Instructor</span> and a mobile teacher. My background has given me a strong foundation in programming and problem-solving. I am looking for an entry-level technology role where I can apply what I know, undergo <span class="keyword">professional training</span>, and grow my career long-term."</p>
+                    <p class="tl">“Magandang araw po. Ako ay isang Information Technology graduate at kasalukuyang kumukuha ng Master’s in IT. May hands-on experience ako sa paggawa ng simpleng web applications sa pamamagitan ng freelancing, at nagtrabaho rin ako bilang IT Instructor at mobile teacher. Dahil sa background ko, may matibay akong pundasyon sa programming at problem-solving. Naghahanap ako ng entry-level na trabaho sa technology kung saan magagamit ko ang alam ko, makakatanggap ng professional training, at mapapalago ang career ko nang pangmatagalan.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Why Accenture?</div>
+                <div class="flashcard-question"><span>Why Accenture?<span class="tl-q">Bakit Accenture?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"I want to join Accenture because it is a <span class="keyword">global leader in technology</span> and known for its <span class="keyword">excellent corporate training</span>. As someone eager to learn and adapt, I know that your <span class="keyword">paid bootcamps and certifications</span> will help me master enterprise-level tools and programming languages. I want to build a long-term technical career in a company that values continuous growth."</p>
+                    <p class="tl">“Gusto kong sumali sa Accenture dahil ito ay global leader sa technology at kilala sa mahusay nitong corporate training. Bilang taong sabik matuto at mag-adapt, alam kong makakatulong ang inyong paid bootcamps at certifications para ma-master ko ang enterprise-level na tools at programming languages. Gusto kong bumuo ng pangmatagalang technical career sa isang kompanyang nagpapahalaga sa tuloy-tuloy na paglago.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Why should we hire you?</div>
+                <div class="flashcard-question"><span>Why should we hire you?<span class="tl-q">Bakit ka namin dapat i-hire?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"You should hire me because I have a solid mix of <span class="keyword">technical knowledge</span> and <span class="keyword">soft skills</span>. I already understand programming fundamentals and databases from my degree, my Master's studies, and my freelance work. At the same time, my experience as an instructor means I have <span class="keyword">strong communication skills</span>, patience, and the ability to work well with different types of people."</p>
+                    <p class="tl">“Dapat ninyo akong i-hire dahil may balanse ako ng technical knowledge at soft skills. Naiintindihan ko na ang programming fundamentals at databases mula sa aking degree, Master’s studies, at freelance work. Kasabay nito, dahil sa karanasan ko bilang instructor, may malakas akong communication skills, pasensya, at kakayahang makipagtrabaho nang maayos sa iba’t ibang uri ng tao.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Strengths and weaknesses</div>
+                <div class="flashcard-question"><span>Strengths and weaknesses<span class="tl-q">Mga kalakasan at kahinaan mo</span></span></div>
                 <div class="flashcard-answer">
                     <p>"My main strength is my <span class="keyword">adaptability</span> and love for learning. My weakness is that I sometimes tend to overthink a coding problem when I get stuck. To handle this, I have learned to <span class="keyword">set a time limit</span>. If I cannot figure out the solution on my own after a while, I use AI as a tool to help me <span class="keyword">understand the logic</span>, look at different angles, and learn the right approach. I never use it to blindly copy answers, but to improve my understanding so I can work more effectively."</p>
+                    <p class="tl">“Ang pangunahing kalakasan ko ay ang aking adaptability at pagmamahal sa pag-aaral. Ang kahinaan ko naman ay minsan sobra kong pinag-iisipan ang isang coding problem kapag na-stuck ako. Para maayos ito, natuto akong maglagay ng time limit. Kapag hindi ko pa rin makuha ang solusyon nang mag-isa pagkalipas ng ilang oras, gumagamit ako ng AI bilang tool para maintindihan ang logic, makita ang iba’t ibang anggulo, at matutunan ang tamang approach. Hindi ko ito ginagamit para basta kumopya ng sagot, kundi para mapalalim ang pag-unawa ko at mas maging epektibo sa trabaho.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Conflict resolution</div>
+                <div class="flashcard-question"><span>Conflict resolution<span class="tl-q">Paano mo inaayos ang hindi pagkakaunawaan?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"When there is a misunderstanding, I always talk to the person <span class="keyword">directly and calmly</span> to understand their side. When I was teaching, we sometimes had disagreements on scheduling. I always <span class="keyword">listen first, find common ground</span>, and focus on the solution rather than the argument. If a problem is purely technical, I like to use AI to explore different perspectives or find neutral, standard ways to solve the system issue together."</p>
+                    <p class="tl">“Kapag may hindi pagkakaunawaan, kinakausap ko ang tao nang direkta at mahinahon para maintindihan ang panig niya. Noong nagtuturo ako, minsan may hindi kami pagkakasundo sa schedule. Lagi akong nakikinig muna, naghahanap ng common ground, at nagfo-focus sa solusyon sa halip na sa pagtatalo. Kapag puro technical ang problema, gumagamit ako ng AI para makita ang iba’t ibang perspektibo o makahanap ng neutral at standard na paraan para sabay naming maayos ang system issue.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Working under pressure</div>
+                <div class="flashcard-question"><span>Working under pressure<span class="tl-q">Paano ka nagtatrabaho kapag may pressure?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"I handle pressure by staying organized and <span class="keyword">breaking big tasks into smaller, manageable steps</span>. When I was balancing teaching and my own graduate studies, things got overwhelming. I listed down priorities and focused on one thing at a time. If I encounter a difficult technical blocker under tight deadlines, I use AI to help me quickly understand the problem and explore options so I can <span class="keyword">fix it efficiently without wasting time</span>."</p>
+                    <p class="tl">“Hinaharap ko ang pressure sa pamamagitan ng pagiging organisado at paghahati ng malalaking gawain sa mas maliliit at kayang gawin na hakbang. Noong sabay kong ginagawa ang pagtuturo at ang graduate studies ko, naging mabigat ang lahat. Inilista ko ang mga priority at isa-isa ko itong tinapos. Kapag may mahirap na technical blocker at mahigpit ang deadline, gumagamit ako ng AI para mabilis maintindihan ang problema at makita ang mga opsyon, para maayos ko ito nang mabilis at walang nasasayang na oras.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Shifting schedule & Relocation</div>
+                <div class="flashcard-question"><span>Shifting schedule & Relocation<span class="tl-q">Shifting schedule at paglipat ng tirahan</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Yes, I am fully aware that tech roles require flexibility. I am <span class="keyword">completely fine with working shifting schedules</span>, night shifts, or holidays depending on the project. I am also <span class="keyword">very willing to relocate to Manila</span>. I know this position is based there, and I am fully prepared to move once hired."</p>
+                    <p class="tl">“Opo, alam kong kailangan ng flexibility sa mga tech role. Ayos lang po sa akin ang shifting schedule, night shift, o pagtatrabaho tuwing holiday depende sa project. Handa rin po akong lumipat sa Manila. Alam kong doon naka-base ang posisyong ito, at handa akong lumipat kapag na-hire.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Salary expectations</div>
+                <div class="flashcard-question"><span>Salary expectations<span class="tl-q">Magkano ang inaasahan mong sahod?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Based on my research for entry-level technology positions here at Accenture, my expected salary is between <span class="keyword">₱23,000 and ₱25,000</span>. However, I am highly flexible and my main priority is the training, growth, and long-term career opportunities you offer."</p>
+                    <p class="tl">“Base sa research ko para sa mga entry-level technology position dito sa Accenture, ang expected salary ko ay nasa pagitan ng ₱23,000 at ₱25,000. Pero flexible po ako, at ang pangunahing priority ko ay ang training, paglago, at pangmatagalang career opportunities na inaalok ninyo.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Why shift from teaching to corporate?</div>
+                <div class="flashcard-question"><span>Why shift from teaching to corporate?<span class="tl-q">Bakit ka lilipat mula sa pagtuturo papunta sa corporate?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"I truly enjoyed teaching because it allowed me to share knowledge and improve my communication skills. However, my true passion has always been <span class="keyword">software development</span> and hands-on technology work. I chose to apply here because I want to focus <span class="keyword">100% of my energy on building and maintaining technical systems</span> within an industry leader like Accenture."</p>
+                    <p class="tl">“Talagang nag-enjoy ako sa pagtuturo dahil nakapagbahagi ako ng kaalaman at gumaling ang communication skills ko. Pero ang tunay kong passion ay software development at hands-on na trabaho sa technology. Pinili kong mag-apply dito dahil gusto kong ibuhos ang buong lakas ko sa pagbuo at pag-maintain ng mga technical system sa isang industry leader tulad ng Accenture.”</p>
                 </div>
             </div>
         </div>
@@ -557,9 +602,11 @@
         <div id="part2" class="section-card">
             <h2>Part 2 – Programming Fundamentals</h2>
             <p>Core building blocks verified using native PHP engine setups.</p>
+            <p class="tl">Ang mga pangunahing building block ng programming, gamit ang PHP bilang halimbawa.</p>
 
             <h3>1. Variables & Data Types</h3>
             <p>Variables hold shifting information. In PHP, they declare via the <code>$</code> operator. PHP is <span class="keyword">loosely typed</span>.</p>
+            <p class="tl">Ang variable ay lalagyan ng impormasyong pwedeng magbago. Sa PHP, nagsisimula ito sa simbolong <code>$</code>. Loosely typed ang PHP, ibig sabihin hindi kailangang ideklara ang data type.</p>
 <pre>&lt;?php
 $name = "Rhondel";  // String
 $age = 25;          // Integer
@@ -568,6 +615,7 @@ $is_dev = true;     // Boolean
 ?&gt;</pre>
 
             <h3>2. Operators & Comparisons</h3>
+            <p class="tl">Ang <code>==</code> ay value lang ang ikinukumpara. Ang <code>===</code> ay value at data type, kaya mas mahigpit at mas ligtas.</p>
 <pre>&lt;?php
 $sum = 10 + 5;           // Arithmetic operator
 $is_equal = (5 == "5");  // true (compares only value)
@@ -575,6 +623,7 @@ $is_strict = (5 === "5"); // false (compares value AND data type)
 ?&gt;</pre>
 
             <h3>3. Control Structures</h3>
+            <p class="tl">Ang if-else ang nagpapasya kung aling code ang tatakbo base sa kondisyon. Ang for loop ay umuulit ng code nang ilang beses.</p>
 <pre>&lt;?php
 // If-else conditional decision logic
 if ($age >= 18) {
@@ -590,6 +639,7 @@ for ($i = 0; $i < 3; $i++) {
 ?&gt;</pre>
 
             <h3>4. Scope & Pass By Value vs Reference</h3>
+            <p class="tl">Pass by value: kopya ang ipinapasa, kaya hindi nagbabago ang orihinal. Pass by reference (<code>&amp;</code>): ang mismong variable ang ipinapasa, kaya nagbabago ang orihinal.</p>
 <pre>&lt;?php
 // Pass By Value (Default copy instantiation)
 function addValue($num) { $num += 5; }
@@ -602,6 +652,7 @@ $y = 10; addRef($y); // $y becomes 15
 
             <h3>5. Recursion</h3>
             <p>Recursion is a process where a function executions calls to itself. It requires a rigid <span class="keyword">base case condition</span> to avoid runtime execution stack overflows.</p>
+            <p class="tl">Ang recursion ay kapag tinatawag ng function ang sarili nito. Kailangan nito ng malinaw na base case para tumigil at hindi magka-stack overflow.</p>
 <pre>&lt;?php
 function countDown($n) {
     if ($n &lt;= 0) { echo "Stop!"; return; } // Base Case
@@ -612,9 +663,10 @@ countDown(3); // Outputs: 3 2 1 Stop!
 ?&gt;</pre>
 
             <div class="flashcard">
-                <div class="flashcard-question">Technical Strategy: What if you get stuck on a coding test or algorithm logic?</div>
+                <div class="flashcard-question"><span>Technical Strategy: What if you get stuck on a coding test or algorithm logic?<span class="tl-q">Ano ang gagawin mo kapag na-stuck ka sa coding test o algorithm?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"When I am stuck on a tough coding problem, I first <span class="keyword">break down the logic on paper</span>. If I still cannot figure out the solution on my own, I use AI as a tool to help me understand the problem, explore alternative logic paths, and learn the optimal approach. I make sure never to use AI to cheat or blindly copy code; I use it purely to <span class="keyword">improve my understanding</span> and work more effectively."</p>
+                    <p class="tl">“Kapag na-stuck ako sa mahirap na coding problem, inuuna kong himayin ang logic sa papel. Kapag hindi ko pa rin makuha ang solusyon nang mag-isa, gumagamit ako ng AI bilang tool para maintindihan ang problema, makita ang ibang paraan ng logic, at matutunan ang pinakamainam na approach. Sinisigurado kong hindi ko ginagamit ang AI para mandaya o basta kumopya ng code; ginagamit ko ito para mapalalim ang pag-unawa ko at mas maging epektibo sa trabaho.”</p>
                 </div>
             </div>
         </div>
@@ -623,15 +675,16 @@ countDown(3); // Outputs: 3 2 1 Stop!
         <div id="part3" class="section-card">
             <h2>Part 3 – Object-Oriented Programming (OOP)</h2>
             <p>OOP is a development approach mapping real-world components to architectural code structures.</p>
+            <p class="tl">Ang OOP ay paraan ng pag-develop kung saan ginagawang code structure ang mga bagay sa totoong mundo.</p>
 
             <h3>Core Concepts Defined</h3>
             <ul>
-                <li><strong>Class:</strong> The program design template or structural <span class="keyword">blueprint</span>.</li>
-                <li><strong>Object:</strong> A concrete single <span class="keyword">instance</span> of a class loaded into active memory.</li>
-                <li><strong>Encapsulation:</strong> Protecting inner data states using <span class="keyword">private/protected visibility fields</span>, forcing access via public getter/setter methods.</li>
-                <li><strong>Inheritance:</strong> Reusing baseline code structures by letting child classes <span class="keyword">extend</span> a parent class.</li>
-                <li><strong>Polymorphism:</strong> Allowing distinct classes to use identical method names while writing unique functional outputs (<span class="keyword">many forms</span>).</li>
-                <li><strong>Abstraction:</strong> Exposing critical interface layouts while <span class="keyword">hiding deep backend structural mechanics</span>.</li>
+                <li><strong>Class:</strong> The program design template or structural <span class="keyword">blueprint</span>.<span class="tl">Ang template o blueprint ng program.</span></li>
+                <li><strong>Object:</strong> A concrete single <span class="keyword">instance</span> of a class loaded into active memory.<span class="tl">Isang konkretong instance ng class na naka-load sa memory.</span></li>
+                <li><strong>Encapsulation:</strong> Protecting inner data states using <span class="keyword">private/protected visibility fields</span>, forcing access via public getter/setter methods.<span class="tl">Pinoprotektahan ang data gamit ang private/protected, at maa-access lang sa pamamagitan ng public getter/setter.</span></li>
+                <li><strong>Inheritance:</strong> Reusing baseline code structures by letting child classes <span class="keyword">extend</span> a parent class.<span class="tl">Muling paggamit ng code: ang child class ay nag-e-extend ng parent class.</span></li>
+                <li><strong>Polymorphism:</strong> Allowing distinct classes to use identical method names while writing unique functional outputs (<span class="keyword">many forms</span>).<span class="tl">Iba’t ibang class na may parehong pangalan ng method pero magkakaiba ang ginagawa (maraming anyo).</span></li>
+                <li><strong>Abstraction:</strong> Exposing critical interface layouts while <span class="keyword">hiding deep backend structural mechanics</span>.<span class="tl">Ipinapakita lang ang mahalagang interface at itinatago ang komplikadong detalye sa likod.</span></li>
             </ul>
 
             <h3>Code Implementation Blueprint</h3>
@@ -656,19 +709,20 @@ echo $pet->speak(); // Outputs: Buddy says: Bark!
 ?&gt;</pre>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is the difference between Interfaces and Abstract Classes?</div>
+                <div class="flashcard-question"><span>What is the difference between Interfaces and Abstract Classes?<span class="tl-q">Ano ang pagkakaiba ng Interface at Abstract Class?</span></span></div>
                 <div class="flashcard-answer">
                     <p><strong>Interfaces</strong> function as a rigid behavior contract containing <span class="keyword">only empty structural definitions</span>; a class can implement several interfaces. <strong>Abstract Classes</strong> act as structural parent baselines that mix both normal built code methods and empty templates; a class can inherit from <span class="keyword">only one parent</span>.</p>
+                    <p class="tl">Ang <strong>Interface</strong> ay parang kontrata ng behavior na may method definitions lang, walang laman; pwedeng mag-implement ang isang class ng maraming interface. Ang <strong>Abstract Class</strong> ay parent class na pwedeng may halong buong method at walang-lamang method; isang parent lang ang pwedeng i-inherit ng isang class.</p>
                 </div>
             </div>
 
             <h3>SOLID Principles</h3>
             <ul>
-                <li><strong>S - Single Responsibility:</strong> A single class does exactly <span class="keyword">one targeted job</span>.</li>
-                <li><strong>O - Open/Closed:</strong> Programs are open to feature scaling but <span class="keyword">closed to core modifications</span>.</li>
-                <li><strong>L - Liskov Substitution:</strong> Child structures must seamlessly <span class="keyword">replace parent positions</span> without breaking application workflows.</li>
-                <li><strong>I - Interface Segregation:</strong> Splitting massive, bulky contracts into <span class="keyword">tiny targeted interfaces</span>.</li>
-                <li><strong>D - Dependency Inversion:</strong> Code structures should look up <span class="keyword">abstract templates</span> rather than concrete classes.</li>
+                <li><strong>S - Single Responsibility:</strong> A single class does exactly <span class="keyword">one targeted job</span>.<span class="tl">Isang class, isang trabaho lang.</span></li>
+                <li><strong>O - Open/Closed:</strong> Programs are open to feature scaling but <span class="keyword">closed to core modifications</span>.<span class="tl">Bukas sa pagdagdag ng feature pero sarado sa pagbabago ng core code.</span></li>
+                <li><strong>L - Liskov Substitution:</strong> Child structures must seamlessly <span class="keyword">replace parent positions</span> without breaking application workflows.<span class="tl">Dapat kayang palitan ng child class ang parent class nang hindi nasisira ang application.</span></li>
+                <li><strong>I - Interface Segregation:</strong> Splitting massive, bulky contracts into <span class="keyword">tiny targeted interfaces</span>.<span class="tl">Hatiin ang malalaking interface sa maliliit at tiyak na interface.</span></li>
+                <li><strong>D - Dependency Inversion:</strong> Code structures should look up <span class="keyword">abstract templates</span> rather than concrete classes.<span class="tl">Dapat umasa ang code sa abstraction (interface), hindi sa konkretong class.</span></li>
             </ul>
         </div>
 
@@ -676,8 +730,10 @@ echo $pet->speak(); // Outputs: Buddy says: Bark!
         <div id="part4" class="section-card">
             <h2>Part 4 – SQL Masterclass</h2>
             <p>Relational databases require clear structural queries to store, access, and manage information sets.</p>
+            <p class="tl">Kailangan ng malinaw na query ang relational database para mag-store, mag-access, at mag-manage ng data.</p>
 
             <h3>1. Query Structuring Clauses</h3>
+            <p class="tl">Ang <code>SELECT</code> ang pumipili ng columns, <code>FROM</code> ang table, <code>WHERE</code> ang nagfi-filter ng rows, at <code>ORDER BY</code> ang nag-aayos ng resulta (<code>DESC</code> = pababa).</p>
 <pre>-- Retrieving and sorting filtered table records
 SELECT employee_id, salary 
 FROM employees 
@@ -685,6 +741,7 @@ WHERE salary >= 25000
 ORDER BY salary DESC;</pre>
 
             <h3>2. Aggregate Calculations & Aggregation Grouping</h3>
+            <p class="tl">Pinagsasama ng <code>GROUP BY</code> ang rows ayon sa column. Nagku-compute ang <code>COUNT</code> at <code>AVG</code> bawat grupo. Ang <code>HAVING</code> ay nagfi-filter ng grupo pagkatapos ng aggregation, samantalang ang <code>WHERE</code> ay bago.</p>
 <pre>-- Aggregating logs and testing groups using HAVING
 SELECT department_id, COUNT(id) AS staff_count, AVG(salary) AS avg_income
 FROM employees
@@ -693,8 +750,8 @@ HAVING AVG(salary) > 30000;</pre>
 
             <h3>3. Structural Table Joins</h3>
             <ul>
-                <li><strong>INNER JOIN:</strong> Extracts only overlapping records <span class="keyword">present in both tables</span>.</li>
-                <li><strong>LEFT JOIN:</strong> Pulls all rows out of the left table alongside matching rows out of the right side table. Missing values display as <span class="keyword">NULL</span>.</li>
+                <li><strong>INNER JOIN:</strong> Extracts only overlapping records <span class="keyword">present in both tables</span>.<span class="tl">Kinukuha lang ang records na meron sa dalawang table.</span></li>
+                <li><strong>LEFT JOIN:</strong> Pulls all rows out of the left table alongside matching rows out of the right side table. Missing values display as <span class="keyword">NULL</span>.<span class="tl">Kinukuha lahat ng rows sa kaliwang table at ang tugma sa kanan. NULL ang lalabas kapag walang tugma.</span></li>
             </ul>
 <pre>SELECT users.name, orders.order_id 
 FROM users 
@@ -702,12 +759,13 @@ LEFT JOIN orders ON users.id = orders.user_id;</pre>
 
             <h3>4. Database Normalization Models</h3>
             <ul>
-                <li><strong>1NF:</strong> Table data cells must be atomic, with only <span class="keyword">single individual data elements</span>.</li>
-                <li><strong>2NF:</strong> Achieves 1NF, and eliminates partial dependencies where non-key columns rely on only a piece of a <span class="keyword">composite key</span>.</li>
-                <li><strong>3NF:</strong> Achieves 2NF, and completely eliminates <span class="keyword">transitive column dependencies</span> (non-key columns relying on other non-key columns).</li>
+                <li><strong>1NF:</strong> Table data cells must be atomic, with only <span class="keyword">single individual data elements</span>.<span class="tl">Dapat atomic ang bawat cell: isang value lang.</span></li>
+                <li><strong>2NF:</strong> Achieves 1NF, and eliminates partial dependencies where non-key columns rely on only a piece of a <span class="keyword">composite key</span>.<span class="tl">Pasado sa 1NF, at walang column na umaasa sa bahagi lang ng composite key.</span></li>
+                <li><strong>3NF:</strong> Achieves 2NF, and completely eliminates <span class="keyword">transitive column dependencies</span> (non-key columns relying on other non-key columns).<span class="tl">Pasado sa 2NF, at walang non-key column na umaasa sa ibang non-key column (transitive dependency).</span></li>
             </ul>
 
             <h3>5. Transaction Control Execution</h3>
+            <p class="tl">Ang transaction ay grupo ng queries na sabay-sabay magtatagumpay o mabibigo. <code>COMMIT</code> para i-save lahat; <code>ROLLBACK</code> para ibalik lahat kapag may error. Halimbawa: paglipat ng pera mula sa isang account papunta sa iba.</p>
 <pre>START TRANSACTION;
 UPDATE accounts SET balance = balance - 1000 WHERE id = 1;
 UPDATE accounts SET balance = balance + 1000 WHERE id = 2;
@@ -715,9 +773,10 @@ COMMIT; -- Complete operations cleanly if safe
 -- ROLLBACK; -- Revert everything back if error strikes</pre>
 
             <div class="flashcard">
-                <div class="flashcard-question">What do you do if you face a highly complex SQL query you cannot design?</div>
+                <div class="flashcard-question"><span>What do you do if you face a highly complex SQL query you cannot design?<span class="tl-q">Ano ang gagawin mo kapag may napakakomplikadong SQL query na hindi mo ma-design?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"If I run into a highly complex query or database problem, I start by <span class="keyword">mapping out the data relationships manually on paper</span>. If I am working independently and get stuck, I use AI as a tool to help me dissect the problem, explore optimized structural options, and learn the correct syntax approach. I use it to <span class="keyword">fully understand the execution plan</span> so I can build reliable, high-performing database queries."</p>
+                    <p class="tl">“Kapag nakaharap ako ng napakakomplikadong query o database problem, inuuna kong i-map ang relasyon ng data sa papel. Kapag mag-isa akong nagtatrabaho at na-stuck, gumagamit ako ng AI bilang tool para himayin ang problema, makita ang mas optimized na opsyon, at matutunan ang tamang syntax. Ginagamit ko ito para lubos na maintindihan ang execution plan, para makagawa ako ng maaasahan at mabilis na database queries.”</p>
                 </div>
             </div>
         </div>
@@ -726,8 +785,10 @@ COMMIT; -- Complete operations cleanly if safe
         <div id="part5" class="section-card">
             <h2>Part 5 – PHP Fundamentals & Web Application States</h2>
             <p>PHP manages web applications by bridging client requests to server-side business workflows.</p>
+            <p class="tl">Ang PHP ang nagdudugtong sa request ng user at sa business logic sa server.</p>
 
             <h3>1. Array Storage Paradigms</h3>
+            <p class="tl">Ang associative array ay nag-iimbak ng data gamit ang pangalang key (string) sa halip na numero.</p>
 <pre>&lt;?php
 // Associative structures store data using named string keys
 $profile = ["name" => "Rhondel", "role" => "Developer"];
@@ -735,14 +796,16 @@ echo $profile["name"];
 ?&gt;</pre>
 
             <div class="flashcard">
-                <div class="flashcard-question">State Persistence: Sessions vs Cookies</div>
+                <div class="flashcard-question"><span>State Persistence: Sessions vs Cookies<span class="tl-q">Session vs Cookie: Saan naka-store ang data?</span></span></div>
                 <div class="flashcard-answer">
                     <p><strong>Session:</strong> Securely locks down state information right <span class="keyword">on the application web server</span> using temporary user access keys. <strong>Cookie:</strong> Pushes textual identification keys inside the user's <span class="keyword">local browser memory</span> tracking configuration timelines.</p>
+                    <p class="tl"><strong>Session:</strong> Naka-store ang data sa web server, at session ID lang ang hawak ng user, kaya mas ligtas. <strong>Cookie:</strong> Naka-store ang maliit na text data sa browser ng user at may expiration time.</p>
                 </div>
             </div>
 
             <h3>3. Injection Defense & Prepared Statements via PDO</h3>
             <p>To defend backend architectures against <span class="keyword">SQL Injection</span>, never mix direct text variables with database statement instructions.</p>
+            <p class="tl">Para maprotektahan ang backend laban sa SQL Injection, huwag kailanman isama nang direkta ang input ng user sa SQL statement. Hinihiwalay ng prepared statement ang data sa command.</p>
 <pre>&lt;?php
 $pdo = new PDO("mysql:host=localhost;dbname=tala_store", "root", "");
 // Prepared structures isolate variables from executable commands safely
@@ -752,6 +815,7 @@ $user = $stmt->fetch();
 ?&gt;</pre>
 
             <h3>4. General Hashing Defenses</h3>
+            <p class="tl">Huwag mag-store ng password bilang plain text. Gumagawa ng BCrypt hash ang <code>password_hash()</code>, at ang <code>password_verify()</code> ang nagche-check kung tama ang password sa login.</p>
 <pre>&lt;?php
 // Secure hashing engine using native strong BCrypt encryption standards
 $secureHash = password_hash("password123", PASSWORD_BCRYPT);
@@ -765,32 +829,35 @@ if (password_verify("password123", $secureHash)) { /* Authorized */ }
         <div id="part6" class="section-card">
             <h2>Part 6 – REST API Concepts</h2>
             <p>REST APIs act as standardized communication endpoints between isolated applications or architectural components.</p>
+            <p class="tl">Ang REST API ay standard na paraan ng komunikasyon sa pagitan ng magkakahiwalay na application o component.</p>
 
             <h3>1. HTTP Request Methods</h3>
+            <p class="tl">Idempotent: pareho ang resulta kahit ilang beses ulitin ang parehong request.</p>
             <table>
                 <tr><th>Verb</th><th>Functional Focus</th><th>Idempotent?</th></tr>
-                <tr><td><strong>GET</strong></td><td>Reads or retrieves resources without changing system states.</td><td><span class="keyword">Yes</span></td></tr>
-                <tr><td><strong>POST</strong></td><td>Submits data to create a completely new record.</td><td><span class="keyword">No</span></td></tr>
-                <tr><td><strong>PUT</strong></td><td>Replaces an entire target resource with a complete updated data set.</td><td><span class="keyword">Yes</span></td></tr>
-                <tr><td><strong>PATCH</strong></td><td>Alters specific fields inside a record while leaving the rest untouched.</td><td><span class="keyword">Yes</span></td></tr>
-                <tr><td><strong>DELETE</strong></td><td>Removes a specific database record from the system.</td><td><span class="keyword">Yes</span></td></tr>
+                <tr><td><strong>GET</strong></td><td>Reads or retrieves resources without changing system states.<span class="tl">Kumukuha o nagbabasa ng data nang hindi binabago ang system.</span></td><td><span class="keyword">Yes</span></td></tr>
+                <tr><td><strong>POST</strong></td><td>Submits data to create a completely new record.<span class="tl">Nagpapadala ng data para gumawa ng bagong record.</span></td><td><span class="keyword">No</span></td></tr>
+                <tr><td><strong>PUT</strong></td><td>Replaces an entire target resource with a complete updated data set.<span class="tl">Pinapalitan ang buong resource ng bagong kumpletong data.</span></td><td><span class="keyword">Yes</span></td></tr>
+                <tr><td><strong>PATCH</strong></td><td>Alters specific fields inside a record while leaving the rest untouched.<span class="tl">Binabago lang ang ilang field ng record at hindi ginagalaw ang iba.</span></td><td><span class="keyword">Yes</span></td></tr>
+                <tr><td><strong>DELETE</strong></td><td>Removes a specific database record from the system.<span class="tl">Binubura ang isang record sa system.</span></td><td><span class="keyword">Yes</span></td></tr>
             </table>
 
             <h3>2. Critical Status Feedback Signals</h3>
             <ul>
-                <li><strong>200 OK:</strong> Request succeeded with data.</li>
-                <li><strong>201 Created:</strong> Request succeeded and a record was added.</li>
-                <li><strong>400 Bad Request:</strong> Client sent bad data or missing parameters.</li>
-                <li><strong>401 Unauthorized:</strong> Missing identity tokens or needs active login state.</li>
-                <li><strong>403 Forbidden:</strong> Identity known, but user lacks necessary authorization permissions.</li>
-                <li><strong>404 Not Found:</strong> The requested endpoint or resource does not exist.</li>
-                <li><strong>500 Server Error:</strong> The application server encountered an internal crash.</li>
+                <li><strong>200 OK:</strong> Request succeeded with data.<span class="tl">Matagumpay ang request at may data.</span></li>
+                <li><strong>201 Created:</strong> Request succeeded and a record was added.<span class="tl">Matagumpay at may nagawang bagong record.</span></li>
+                <li><strong>400 Bad Request:</strong> Client sent bad data or missing parameters.<span class="tl">Mali ang data o kulang ang parameter na ipinadala ng client.</span></li>
+                <li><strong>401 Unauthorized:</strong> Missing identity tokens or needs active login state.<span class="tl">Walang token o kailangang mag-login.</span></li>
+                <li><strong>403 Forbidden:</strong> Identity known, but user lacks necessary authorization permissions.<span class="tl">Kilala ang user pero wala itong pahintulot.</span></li>
+                <li><strong>404 Not Found:</strong> The requested endpoint or resource does not exist.<span class="tl">Hindi umiiral ang endpoint o resource.</span></li>
+                <li><strong>500 Server Error:</strong> The application server encountered an internal crash.<span class="tl">Nagka-error sa loob ng server.</span></li>
             </ul>
 
             <div class="flashcard">
-                <div class="flashcard-question">Architecture Tools: REST vs SOAP</div>
+                <div class="flashcard-question"><span>Architecture Tools: REST vs SOAP<span class="tl-q">REST vs SOAP: Ano ang pagkakaiba?</span></span></div>
                 <div class="flashcard-answer">
                     <p><strong>REST</strong> is an architectural approach built around flexible data payloads like <span class="keyword">JSON</span>, prioritizing execution speed and efficiency. <strong>SOAP</strong> is a highly strict messaging protocol running exclusively on <span class="keyword">XML</span>, heavily utilized by large enterprise networks due to its rigid built-in security features.</p>
+                    <p class="tl">Ang <strong>REST</strong> ay architectural style na gumagamit ng flexible na data format tulad ng JSON, kaya mabilis at magaan. Ang <strong>SOAP</strong> ay mahigpit na messaging protocol na XML lang ang gamit; madalas itong gamitin ng malalaking enterprise dahil sa built-in security features nito.</p>
                 </div>
             </div>
         </div>
@@ -799,23 +866,26 @@ if (password_verify("password123", $secureHash)) { /* Authorized */ }
         <div id="part7" class="section-card">
             <h2>Part 7 – MVC Architecture</h2>
             <p>MVC isolates application concerns to make code modular, highly maintainable, and scalable.</p>
+            <p class="tl">Hinahati ng MVC ang application sa tatlong bahagi para maging modular, madaling i-maintain, at scalable ang code.</p>
 
             <h3>The Architectural Components</h3>
             <ul>
-                <li><strong>Model:</strong> Directs the application data structures, manages business rules, and interfaces with the <span class="keyword">database</span>.</li>
-                <li><strong>View:</strong> Formats and displays the interface design onto the user's screen (<span class="keyword">HTML/Blade templates</span>).</li>
-                <li><strong>Controller:</strong> Functions as the operational processor, translating incoming client inputs into database directions and updating the visual view (<span class="keyword">the brain</span>).</li>
+                <li><strong>Model:</strong> Directs the application data structures, manages business rules, and interfaces with the <span class="keyword">database</span>.<span class="tl">Humahawak sa data, business rules, at komunikasyon sa database.</span></li>
+                <li><strong>View:</strong> Formats and displays the interface design onto the user's screen (<span class="keyword">HTML/Blade templates</span>).<span class="tl">Ang ipinapakita sa screen ng user (HTML/Blade templates).</span></li>
+                <li><strong>Controller:</strong> Functions as the operational processor, translating incoming client inputs into database directions and updating the visual view (<span class="keyword">the brain</span>).<span class="tl">Ang utak: tumatanggap ng input ng user, nag-uutos sa Model, at nag-a-update ng View.</span></li>
             </ul>
 
             <h3>Laravel Core Lifecycle Flow</h3>
             <p style="background: rgba(148, 163, 184, 0.12); padding: 16px; border-radius: 8px; font-size: 0.95rem; font-weight: 500; text-align: center;">
                 User Request &rarr; <code>public/index.php</code> Entry &rarr; Middleware Filters &rarr; Route Mapping &rarr; Controller Logic Execution &rarr; Model Database Call &rarr; Blade Template Generation &rarr; Client View Response.
             </p>
+            <p class="tl">Request ng user &rarr; <code>public/index.php</code> &rarr; Middleware &rarr; Route &rarr; Controller &rarr; Model (database) &rarr; Blade template &rarr; Response sa user.</p>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is a "Fat Controller" anomaly?</div>
+                <div class="flashcard-question"><span>What is a "Fat Controller" anomaly?<span class="tl-q">Ano ang “Fat Controller”?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"A fat controller happens when you pack too much database logic or calculations inside a controller method. We avoid this by keeping controllers thin, meaning they should <span class="keyword">only delegate tasks</span>. Complex business logic should be pushed down into the <span class="keyword">Model or custom Service layers</span>."</p>
+                    <p class="tl">“Nangyayari ang fat controller kapag sobrang dami ng database logic o kalkulasyon sa loob ng controller method. Iniiwasan namin ito sa pamamagitan ng pagpapanatiling manipis ng controller, ibig sabihin dapat ipinapasa lang nito ang trabaho. Ang komplikadong business logic ay dapat ilipat sa Model o sa custom Service layer.”</p>
                 </div>
             </div>
         </div>
@@ -824,20 +894,22 @@ if (password_verify("password123", $secureHash)) { /* Authorized */ }
         <div id="part8" class="section-card">
             <h2>Part 8 – Git & Version Control Operations</h2>
             <p>Git tracks code history across local files, protecting code bases from data loss during team collaboration phases.</p>
+            <p class="tl">Sinusubaybayan ng Git ang history ng code, kaya protektado ito laban sa pagkawala ng data habang nagtutulungan ang team.</p>
 
             <h3>1. Essential Terminal Commands</h3>
             <ul>
-                <li><code>git init</code>: Initializes a brand new local repository.</li>
-                <li><code>git status</code>: Inspects current project modifications and tracking state.</li>
-                <li><code>git add .</code>: Stages all active changes for tracking.</li>
-                <li><code>git commit -m "msg"</code>: Saves the staged snapshot into the local history log.</li>
-                <li><code>git checkout -b branch_name</code>: Spreads out a new feature development path and switches to it.</li>
-                <li><code>git pull origin main</code>: Fetches the newest updates from the remote cloud repository and merges them into your active files right away.</li>
-                <li><code>git push origin branch_name</code>: Uploads local branch changes to GitHub.</li>
+                <li><code>git init</code>: Initializes a brand new local repository.<span class="tl">Gumagawa ng bagong local repository.</span></li>
+                <li><code>git status</code>: Inspects current project modifications and tracking state.<span class="tl">Tinitingnan ang mga binago at kung alin ang naka-track.</span></li>
+                <li><code>git add .</code>: Stages all active changes for tracking.<span class="tl">Ini-stage ang lahat ng pagbabago.</span></li>
+                <li><code>git commit -m "msg"</code>: Saves the staged snapshot into the local history log.<span class="tl">Sine-save ang naka-stage na snapshot sa local history.</span></li>
+                <li><code>git checkout -b branch_name</code>: Spreads out a new feature development path and switches to it.<span class="tl">Gumagawa ng bagong branch at lumilipat dito.</span></li>
+                <li><code>git pull origin main</code>: Fetches the newest updates from the remote cloud repository and merges them into your active files right away.<span class="tl">Kinukuha ang pinakabagong update mula sa remote repository at mine-merge agad sa files mo.</span></li>
+                <li><code>git push origin branch_name</code>: Uploads local branch changes to GitHub.<span class="tl">Ina-upload ang mga pagbabago ng local branch sa GitHub.</span></li>
             </ul>
 
             <h3>2. Resolving Merge Conflict Errors</h3>
             <p>Merge conflicts occur when two developers write changes to the <span class="keyword">exact same line of code</span> within a file, and Git cannot determine which one to keep automatically.</p>
+            <p class="tl">Nangyayari ang merge conflict kapag dalawang developer ang nagbago sa parehong linya ng code sa isang file, at hindi alam ng Git kung alin ang itatabi. Para ayusin: buksan ang file, burahin ang conflict markers (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>), piliin ang tamang code, tapos i-save, i-stage, at i-commit.</p>
 <pre>// Open the conflicting file in your text editor and look for Git conflict markers:
 &lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
 echo "Keep my local design changes";
@@ -851,11 +923,14 @@ echo "Incoming remote system update";
         <div id="part9" class="section-card">
             <h2>Part 9 – HTML, CSS & JavaScript UI Development</h2>
             <p>Front-end principles ensure interfaces are structurally sound, responsive across devices, and dynamically interactive.</p>
+            <p class="tl">Tinitiyak ng front-end principles na maayos ang istruktura ng interface, responsive sa lahat ng device, at interactive.</p>
 
             <h3>1. Structural Semantics & Accessibility</h3>
             <p>Semantic layouts utilize tags like <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;nav&gt;</code> instead of plain layout blocks. This improves <span class="keyword">SEO layout parsing</span> and assists accessibility screen readers.</p>
+            <p class="tl">Gumagamit ang semantic layout ng tags tulad ng <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, at <code>&lt;nav&gt;</code> sa halip na puro <code>&lt;div&gt;</code>. Nakakatulong ito sa SEO at sa mga screen reader para sa accessibility.</p>
 
             <h3>2. CSS Grid & Responsive Media Rules</h3>
+            <p class="tl">Tatlong column ang grid sa malaking screen. Kapag 768px pababa ang lapad, nagiging isang column na lang ito dahil sa media query.</p>
 <pre>/* Multi-column Grid setup that collapses into a single column layout on smaller viewports */
 .grid-box {
     display: grid;
@@ -867,6 +942,7 @@ echo "Incoming remote system update";
 }</pre>
 
             <h3>3. Asynchronous JavaScript & Fetch Execution</h3>
+            <p class="tl">Hinihintay ng <code>async/await</code> ang resulta ng fetch nang hindi nafi-freeze ang page. Ang <code>try/catch</code> ang sumasalo sa error kapag pumalya ang API.</p>
 <pre>// Utilizing modern ES6 Async/Await standards to fetch data cleanly
 async function fetchSystemData() {
     try {
@@ -886,15 +962,16 @@ async function fetchSystemData() {
         <div id="part10" class="section-card">
             <h2>Part 10 – Data Structures</h2>
             <p>Data structures organize machine data collections to ensure system execution memory remains clean and performant.</p>
+            <p class="tl">Inaayos ng data structures ang koleksyon ng data para malinis at mabilis ang paggamit ng memory.</p>
 
             <h3>Core Implementations</h3>
             <ul>
-                <li><strong>Arrays:</strong> Sequential memory slots holding values accessible via automated index locations.</li>
-                <li><strong>Linked Lists:</strong> Elements separated across system memory links, referencing each other using structural <span class="keyword">node pointers</span>.</li>
-                <li><strong>Stack (LIFO):</strong> Sequential data queue where items enter and exit through the same top slot—<span class="keyword">Last In, First Out</span>.</li>
-                <li><strong>Queue (FIFO):</strong> Standard line management system where components enter through the back and leave through the front—<span class="keyword">First In, First Out</span>.</li>
-                <li><strong>Hash Table:</strong> Maps specific data tracking strings to targeted values using <span class="keyword">hashing logic</span> for near-instant access.</li>
-                <li><strong>Binary Search Tree (BST):</strong> Sorted hierarchical nodes where left paths carry smaller numbers and right values hold larger scales.</li>
+                <li><strong>Arrays:</strong> Sequential memory slots holding values accessible via automated index locations.<span class="tl">Magkakasunod na lalagyan sa memory na maa-access gamit ang index.</span></li>
+                <li><strong>Linked Lists:</strong> Elements separated across system memory links, referencing each other using structural <span class="keyword">node pointers</span>.<span class="tl">Mga node na nakakalat sa memory at magkakaugnay gamit ang pointer.</span></li>
+                <li><strong>Stack (LIFO):</strong> Sequential data queue where items enter and exit through the same top slot—<span class="keyword">Last In, First Out</span>.<span class="tl">Pumapasok at lumalabas ang data sa iisang dulo: ang huling pumasok, unang lalabas. Halimbawa: Undo button.</span></li>
+                <li><strong>Queue (FIFO):</strong> Standard line management system where components enter through the back and leave through the front—<span class="keyword">First In, First Out</span>.<span class="tl">Parang pila: pumapasok sa likod, lumalabas sa harap. Ang unang pumasok, unang lalabas.</span></li>
+                <li><strong>Hash Table:</strong> Maps specific data tracking strings to targeted values using <span class="keyword">hashing logic</span> for near-instant access.<span class="tl">Iniuugnay ang key sa value gamit ang hashing, kaya halos instant ang paghahanap.</span></li>
+                <li><strong>Binary Search Tree (BST):</strong> Sorted hierarchical nodes where left paths carry smaller numbers and right values hold larger scales.<span class="tl">Nakaayos na tree kung saan nasa kaliwa ang mas maliliit na value at nasa kanan ang mas malalaki.</span></li>
             </ul>
         </div>
 
@@ -902,18 +979,19 @@ async function fetchSystemData() {
         <div id="part11" class="section-card">
             <h2>Part 11 – Algorithms & Big-O Complexity</h2>
             <p>Algorithms execute logical tasks, evaluated using Big-O notation to track time and space scalability scales.</p>
+            <p class="tl">Ang algorithm ay hakbang-hakbang na paraan ng paglutas ng problema. Sinusukat ang bilis at gamit nito sa memory gamit ang Big-O notation.</p>
 
             <h3>1. Searching Operations</h3>
             <ul>
-                <li><strong>Linear Search (O(n) Complexity):</strong> Scans through every record in an unorganized array sequentially.</li>
-                <li><strong>Binary Search (O(log n) Complexity):</strong> Constantly cuts a sorted data list in half to find a specific key. <span class="keyword">Requires pre-sorted inputs</span>.</li>
+                <li><strong>Linear Search (O(n) Complexity):</strong> Scans through every record in an unorganized array sequentially.<span class="tl">Isa-isang tinitingnan ang bawat record hanggang makita ang hinahanap.</span></li>
+                <li><strong>Binary Search (O(log n) Complexity):</strong> Constantly cuts a sorted data list in half to find a specific key. <span class="keyword">Requires pre-sorted inputs</span>.<span class="tl">Paulit-ulit na hinahati sa dalawa ang sorted na listahan para mahanap ang key. Kailangang naka-sort muna ang data.</span></li>
             </ul>
 
             <h3>2. Core Performance Complexities</h3>
             <ul>
-                <li><strong>O(1) [Constant Time]:</strong> Execution speed remains completely independent of data input volume.</li>
-                <li><strong>O(n) [Linear Time]:</strong> Execution runtime scales in a direct straight line relative to the size of incoming data.</li>
-                <li><strong>O(n²) [Quadratic Time]:</strong> Performance drops sharply due to <span class="keyword">nested loops</span> running inside data logic sets.</li>
+                <li><strong>O(1) [Constant Time]:</strong> Execution speed remains completely independent of data input volume.<span class="tl">Pareho ang bilis kahit gaano kalaki ang data.</span></li>
+                <li><strong>O(n) [Linear Time]:</strong> Execution runtime scales in a direct straight line relative to the size of incoming data.<span class="tl">Tumataas ang oras nang kasabay ng laki ng data.</span></li>
+                <li><strong>O(n²) [Quadratic Time]:</strong> Performance drops sharply due to <span class="keyword">nested loops</span> running inside data logic sets.<span class="tl">Mabilis bumagal dahil sa nested loops (loop sa loob ng loop).</span></li>
             </ul>
         </div>
 
@@ -921,29 +999,34 @@ async function fetchSystemData() {
         <div id="part12" class="section-card">
             <h2>Part 12 – Laravel Framework Core Master Class</h2>
             <p>An enterprise-level overview of Laravel components, tools, and operational setups.</p>
+            <p class="tl">Overview ng mga pangunahing component, tools, at setup ng Laravel para sa enterprise.</p>
 
             <h3>1. Security Token Controls & APIs</h3>
             <p>Laravel utilizes <span class="keyword">Sanctum</span> to deliver lightweight, secure, token-based API authentication states for single-page applications and mobile layers without bulky OAuth configurations.</p>
+            <p class="tl">Gumagamit ang Laravel ng Sanctum para sa magaan at ligtas na token-based API authentication ng single-page apps at mobile apps, nang hindi kailangan ang komplikadong OAuth setup.</p>
 
             <h3>2. Database Schema Migrations & Testing Seeders</h3>
             <ul>
-                <li><strong>Migrations:</strong> Code-driven table structural blueprints acting as <span class="keyword">version control tracking histories</span> for database alterations.</li>
-                <li><strong>Seeders & Factories:</strong> Scripts injected to populate tables with starting structural keys or bulk fake development data.</li>
+                <li><strong>Migrations:</strong> Code-driven table structural blueprints acting as <span class="keyword">version control tracking histories</span> for database alterations.<span class="tl">Code na nagsisilbing blueprint ng table, at version control ng mga pagbabago sa database.</span></li>
+                <li><strong>Seeders & Factories:</strong> Scripts injected to populate tables with starting structural keys or bulk fake development data.<span class="tl">Scripts na naglalagay ng panimulang data o maraming fake data para sa development.</span></li>
             </ul>
 
             <h3>3. System Performance Optimizations: Jobs & Queues</h3>
             <p>Time-consuming, heavy infrastructure tasks like system alert logs or image processing operations are dispatched into <span class="keyword">Background Jobs</span> and queued using Redis or local databases. This prevents application pages from hanging or running slowly for users.</p>
+            <p class="tl">Ipinapasa sa Background Jobs ang mabibigat na gawain, tulad ng pagpapadala ng email o pag-process ng image, at ini-queue ito gamit ang Redis o database. Dahil dito, hindi bumabagal o nagha-hang ang page para sa user.</p>
 
             <h3>4. Production Server Hosting Deployments</h3>
             <p>To deploy local applications to virtual private servers (like Hostinger VPS environments), you configure Nginx/Apache tracking blocks, isolate credentials inside secure <code>.env</code> configurations, provision active SSL encryptions via Let's Encrypt, and secure route caching through Artisan terminal commands:</p>
+            <p class="tl">Para i-deploy ang application sa VPS (tulad ng Hostinger), i-configure ang Nginx o Apache, itago ang credentials sa <code>.env</code> file, maglagay ng SSL gamit ang Let’s Encrypt, at i-cache ang config at routes gamit ang Artisan commands:</p>
 <pre>php artisan config:cache
 php artisan route:cache
 php artisan migrate --force</pre>
 
             <div class="flashcard">
-                <div class="flashcard-question">Closing Mindset: How do you explain your relationship with technical AI tools?</div>
+                <div class="flashcard-question"><span>Closing Mindset: How do you explain your relationship with technical AI tools?<span class="tl-q">Paano mo ipapaliwanag ang paggamit mo ng AI tools?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"If I encounter an environment configuration error, an obscure system bug, or a complex concept that I cannot resolve independently, I use AI as a tool to inspect the error log, clarify the underlying framework mechanics, and learn the correct engineering convention. I <span class="keyword">never use it to blindly copy fixes</span>—I use it to build up my problem-solving skills so I can handle similar challenges autonomously in the future."</p>
+                    <p class="tl">“Kapag nakaharap ako ng configuration error, kakaibang bug, o komplikadong konsepto na hindi ko maayos nang mag-isa, gumagamit ako ng AI bilang tool para suriin ang error log, linawin kung paano gumagana ang framework, at matutunan ang tamang paraan. Hindi ko ito ginagamit para basta kumopya ng fix. Ginagamit ko ito para palakasin ang problem-solving skills ko, para kaya ko nang harapin nang mag-isa ang ganitong problema sa susunod.”</p>
                 </div>
             </div>
         </div>
@@ -952,137 +1035,153 @@ php artisan migrate --force</pre>
         <div id="part13" class="section-card">
             <h2>Part 13 – Generative AI Study Guide</h2>
             <p>Core Gen-AI concepts and common interview questions. Accenture invests heavily in AI, so expect at least one question on it.</p>
+            <p class="tl">Mga pangunahing konsepto ng Gen-AI at karaniwang interview questions. Malaki ang puhunan ng Accenture sa AI, kaya asahan ang kahit isang tanong tungkol dito.</p>
 
             <h3>1. Foundations</h3>
             <ul>
-                <li><strong>Generative AI:</strong> AI that <span class="keyword">creates new content</span> (text, images, code, audio) by learning patterns from training data.</li>
-                <li><strong>LLM (Large Language Model):</strong> A transformer-based model trained to <span class="keyword">predict the next token</span> over huge amounts of text.</li>
-                <li><strong>Token:</strong> A chunk of text (often part of a word). Cost, rate limits and the <span class="keyword">context window</span> are counted in tokens.</li>
-                <li><strong>Temperature:</strong> Controls randomness. <span class="keyword">Low = focused and repeatable</span>, high = creative and varied.</li>
-                <li><strong>Hallucination:</strong> A confident but <span class="keyword">false or made-up answer</span>.</li>
+                <li><strong>Generative AI:</strong> AI that <span class="keyword">creates new content</span> (text, images, code, audio) by learning patterns from training data.<span class="tl">AI na gumagawa ng bagong content (text, image, code, audio) sa pamamagitan ng pag-aaral ng patterns mula sa training data.</span></li>
+                <li><strong>LLM (Large Language Model):</strong> A transformer-based model trained to <span class="keyword">predict the next token</span> over huge amounts of text.<span class="tl">Model na base sa transformer at sinanay para hulaan ang susunod na token mula sa napakaraming text.</span></li>
+                <li><strong>Token:</strong> A chunk of text (often part of a word). Cost, rate limits and the <span class="keyword">context window</span> are counted in tokens.<span class="tl">Maliit na piraso ng text (madalas bahagi ng salita). Sa tokens binibilang ang cost, rate limits, at context window.</span></li>
+                <li><strong>Temperature:</strong> Controls randomness. <span class="keyword">Low = focused and repeatable</span>, high = creative and varied.<span class="tl">Kinokontrol ang randomness. Mababa = focused at pare-pareho ang sagot; mataas = creative at iba-iba.</span></li>
+                <li><strong>Hallucination:</strong> A confident but <span class="keyword">false or made-up answer</span>.<span class="tl">Sagot na mukhang sigurado pero mali o imbento.</span></li>
             </ul>
 
             <h3>2. How Models Work</h3>
             <ul>
-                <li><strong>Transformer:</strong> Stacked layers of <span class="keyword">self-attention</span> plus feed-forward networks; processes all tokens in parallel.</li>
-                <li><strong>Self-Attention:</strong> Each token weighs every other token to gather context (Query, Key, Value vectors).</li>
-                <li><strong>Embeddings:</strong> Text turned into number vectors where <span class="keyword">similar meaning = nearby vectors</span>; used for semantic search.</li>
-                <li><strong>Pre-training vs Post-training:</strong> Pre-training gives knowledge; fine-tuning and <span class="keyword">RLHF</span> make the model follow instructions safely.</li>
-                <li><strong>Diffusion Models:</strong> Generate images by <span class="keyword">removing noise step by step</span>, guided by a text prompt.</li>
+                <li><strong>Transformer:</strong> Stacked layers of <span class="keyword">self-attention</span> plus feed-forward networks; processes all tokens in parallel.<span class="tl">Patong-patong na layer ng self-attention at feed-forward network; sabay-sabay nitong pinoproseso ang lahat ng token.</span></li>
+                <li><strong>Self-Attention:</strong> Each token weighs every other token to gather context (Query, Key, Value vectors).<span class="tl">Tinitimbang ng bawat token ang lahat ng ibang token para makuha ang konteksto (Query, Key, Value vectors).</span></li>
+                <li><strong>Embeddings:</strong> Text turned into number vectors where <span class="keyword">similar meaning = nearby vectors</span>; used for semantic search.<span class="tl">Ginagawang listahan ng numero (vector) ang text; magkalapit ang vector kapag magkahawig ang kahulugan. Ginagamit sa semantic search.</span></li>
+                <li><strong>Pre-training vs Post-training:</strong> Pre-training gives knowledge; fine-tuning and <span class="keyword">RLHF</span> make the model follow instructions safely.<span class="tl">Sa pre-training nakukuha ang kaalaman; sa fine-tuning at RLHF natututo ang model na sumunod sa instruction nang ligtas.</span></li>
+                <li><strong>Diffusion Models:</strong> Generate images by <span class="keyword">removing noise step by step</span>, guided by a text prompt.<span class="tl">Gumagawa ng image sa pamamagitan ng unti-unting pag-alis ng noise, ginagabayan ng text prompt.</span></li>
             </ul>
 
             <h3>3. Prompt Engineering</h3>
             <ul>
-                <li><strong>Zero-shot:</strong> Instructions only. <strong>Few-shot:</strong> Add a few <span class="keyword">input/output examples</span> to copy.</li>
-                <li><strong>Chain-of-Thought:</strong> Ask the model to <span class="keyword">reason step by step</span> before answering.</li>
-                <li><strong>System Prompt:</strong> Developer-level instructions that set role, rules, tone and output format.</li>
-                <li><strong>Structured Output:</strong> Request <span class="keyword">JSON with a schema</span> and validate it in code.</li>
+                <li><strong>Zero-shot:</strong> Instructions only. <strong>Few-shot:</strong> Add a few <span class="keyword">input/output examples</span> to copy.<span class="tl">Zero-shot: instruction lang. Few-shot: may kasamang ilang halimbawa ng input at output na gagayahin.</span></li>
+                <li><strong>Chain-of-Thought:</strong> Ask the model to <span class="keyword">reason step by step</span> before answering.<span class="tl">Ipinapagawa sa model ang hakbang-hakbang na pag-iisip bago sumagot.</span></li>
+                <li><strong>System Prompt:</strong> Developer-level instructions that set role, rules, tone and output format.<span class="tl">Instruction mula sa developer na nagtatakda ng role, rules, tono, at format ng output.</span></li>
+                <li><strong>Structured Output:</strong> Request <span class="keyword">JSON with a schema</span> and validate it in code.<span class="tl">Humingi ng JSON na may schema at i-validate ito sa code.</span></li>
             </ul>
 
             <h3>4. RAG (Retrieval-Augmented Generation)</h3>
             <p style="background: rgba(148, 163, 184, 0.12); padding: 16px; border-radius: 8px; font-size: 0.95rem; font-weight: 500; text-align: center;">
                 Documents &rarr; Split into Chunks &rarr; Create Embeddings &rarr; Store in Vector DB &rarr; User Question &rarr; Retrieve Top Matches &rarr; Add to Prompt &rarr; LLM Answers with Sources.
             </p>
+            <p class="tl">Documents &rarr; hatiin sa chunks &rarr; gumawa ng embeddings &rarr; i-store sa vector DB &rarr; tanong ng user &rarr; kunin ang pinakatugmang chunks &rarr; idagdag sa prompt &rarr; sasagot ang LLM kasama ang sources.</p>
             <p>RAG gives the model <span class="keyword">current and private company data</span> without retraining, and reduces hallucinations because answers are grounded in real documents.</p>
+            <p class="tl">Binibigyan ng RAG ang model ng bago at pribadong data ng kompanya nang hindi na kailangang i-retrain, at nababawasan ang hallucination dahil nakabatay ang sagot sa totoong dokumento.</p>
 
             <h3>5. Fine-tuning, Agents & Production</h3>
             <ul>
-                <li><strong>Fine-tuning:</strong> Further training on your examples to teach <span class="keyword">format, tone or a narrow task</span>. <strong>LoRA</strong> trains small adapter weights instead of the whole model.</li>
-                <li><strong>AI Agent:</strong> An LLM in a loop that <span class="keyword">plans, calls tools, checks results</span> and repeats until the goal is done.</li>
-                <li><strong>Tool / Function Calling:</strong> The model returns a structured call; <span class="keyword">your code runs it</span> and sends back the result.</li>
-                <li><strong>MCP (Model Context Protocol):</strong> An open standard for connecting tools and data sources to AI apps.</li>
-                <li><strong>Prompt Injection:</strong> Hidden instructions in untrusted input that try to <span class="keyword">hijack the model</span>.</li>
-                <li><strong>Cost Control:</strong> Smaller models for simple tasks, prompt caching, shorter context, streaming responses.</li>
+                <li><strong>Fine-tuning:</strong> Further training on your examples to teach <span class="keyword">format, tone or a narrow task</span>. <strong>LoRA</strong> trains small adapter weights instead of the whole model.<span class="tl">Dagdag na training gamit ang sarili mong mga halimbawa para ituro ang format, tono, o isang tiyak na gawain. Nagti-train lang ang LoRA ng maliliit na adapter weights sa halip na buong model.</span></li>
+                <li><strong>AI Agent:</strong> An LLM in a loop that <span class="keyword">plans, calls tools, checks results</span> and repeats until the goal is done.<span class="tl">LLM na umiikot sa loop: nagpaplano, gumagamit ng tools, tinitingnan ang resulta, at umuulit hanggang matapos ang layunin.</span></li>
+                <li><strong>Tool / Function Calling:</strong> The model returns a structured call; <span class="keyword">your code runs it</span> and sends back the result.<span class="tl">Nagbabalik ang model ng structured na tawag; ang code mo ang magpapatakbo nito at magbabalik ng resulta.</span></li>
+                <li><strong>MCP (Model Context Protocol):</strong> An open standard for connecting tools and data sources to AI apps.<span class="tl">Open standard para ikonekta ang tools at data sources sa AI apps.</span></li>
+                <li><strong>Prompt Injection:</strong> Hidden instructions in untrusted input that try to <span class="keyword">hijack the model</span>.<span class="tl">Nakatagong instruction sa hindi pinagkakatiwalaang input na sinusubukang agawin ang kontrol sa model.</span></li>
+                <li><strong>Cost Control:</strong> Smaller models for simple tasks, prompt caching, shorter context, streaming responses.<span class="tl">Gumamit ng mas maliit na model sa simpleng gawain, prompt caching, mas maikling context, at streaming responses.</span></li>
             </ul>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is Generative AI?</div>
+                <div class="flashcard-question"><span>What is Generative AI?<span class="tl-q">Ano ang Generative AI?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Generative AI is a type of artificial intelligence that <span class="keyword">creates new content</span>, such as text, images, code or audio, by learning patterns from large amounts of data. Examples are ChatGPT and Claude for text, and image generators like Midjourney. Unlike traditional AI that only classifies or predicts, it <span class="keyword">produces original output</span>."</p>
+                    <p class="tl">“Ang Generative AI ay uri ng artificial intelligence na gumagawa ng bagong content, tulad ng text, image, code o audio, sa pamamagitan ng pag-aaral ng patterns mula sa napakaraming data. Halimbawa nito ang ChatGPT at Claude para sa text, at image generators tulad ng Midjourney. Hindi tulad ng tradisyonal na AI na nagka-classify o nagpe-predict lang, gumagawa ito ng orihinal na output.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is a Large Language Model (LLM)?</div>
+                <div class="flashcard-question"><span>What is a Large Language Model (LLM)?<span class="tl-q">Ano ang Large Language Model (LLM)?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"An LLM is a neural network based on the <span class="keyword">transformer architecture</span>, trained on huge amounts of text to <span class="keyword">predict the next word or token</span>. After extra training to follow instructions, it can answer questions, summarize, translate and write code."</p>
+                    <p class="tl">“Ang LLM ay neural network na base sa transformer architecture, sinanay sa napakaraming text para hulaan ang susunod na salita o token. Pagkatapos ng dagdag na training para sumunod sa instruction, kaya na nitong sumagot ng tanong, mag-summarize, mag-translate, at magsulat ng code.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">Traditional AI/ML vs Generative AI?</div>
+                <div class="flashcard-question"><span>Traditional AI/ML vs Generative AI?<span class="tl-q">Tradisyonal na AI/ML vs Generative AI?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Traditional machine learning usually <span class="keyword">classifies or predicts</span>, like detecting spam or forecasting sales. Generative AI <span class="keyword">creates new content</span>. Technically, discriminative models learn the boundary between classes, while generative models learn the data distribution itself."</p>
+                    <p class="tl">“Kadalasang nagka-classify o nagpe-predict ang tradisyonal na machine learning, tulad ng pag-detect ng spam o pag-forecast ng sales. Gumagawa naman ng bagong content ang Generative AI. Sa teknikal na paliwanag, natututunan ng discriminative model ang hangganan sa pagitan ng mga class, habang natututunan ng generative model ang mismong distribution ng data.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is a hallucination and how do you reduce it?</div>
+                <div class="flashcard-question"><span>What is a hallucination and how do you reduce it?<span class="tl-q">Ano ang hallucination at paano ito binabawasan?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"A hallucination is when the AI gives an answer that <span class="keyword">sounds correct but is false</span>. We reduce it by <span class="keyword">grounding the model with RAG</span>, asking it to cite sources, allowing it to say ‘I don’t know’, lowering the temperature, and always <span class="keyword">verifying important outputs</span>."</p>
+                    <p class="tl">“Ang hallucination ay kapag nagbigay ang AI ng sagot na mukhang tama pero mali. Nababawasan ito sa pamamagitan ng pag-ground sa model gamit ang RAG, pagpapa-cite ng sources, pagpayag na sabihin nitong ‘hindi ko alam’, pagbaba ng temperature, at laging pag-verify ng mahahalagang output.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is a token and a context window?</div>
+                <div class="flashcard-question"><span>What is a token and a context window?<span class="tl-q">Ano ang token at context window?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"A token is a small piece of text, often part of a word, that the model reads and writes. The context window is the <span class="keyword">maximum number of tokens</span> the model can handle in one request, including the prompt and the answer. Pricing is also <span class="keyword">based on tokens</span>."</p>
+                    <p class="tl">“Ang token ay maliit na piraso ng text, madalas bahagi ng salita, na binabasa at isinusulat ng model. Ang context window ay ang pinakamaraming token na kayang hawakan ng model sa isang request, kasama ang prompt at ang sagot. Base rin sa tokens ang presyo.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is prompt engineering?</div>
+                <div class="flashcard-question"><span>What is prompt engineering?<span class="tl-q">Ano ang prompt engineering?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Prompt engineering is writing clear instructions to get reliable results from an AI model. A good prompt includes a <span class="keyword">role, the task, context, constraints and the output format</span>. Techniques include few-shot examples and asking the model to reason step by step."</p>
+                    <p class="tl">“Ang prompt engineering ay pagsusulat ng malinaw na instruction para makakuha ng maaasahang resulta mula sa AI model. May role, task, context, constraints, at output format ang magandang prompt. Kasama sa mga technique ang few-shot examples at pagpapaisip sa model nang hakbang-hakbang.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is RAG and why do companies use it?</div>
+                <div class="flashcard-question"><span>What is RAG and why do companies use it?<span class="tl-q">Ano ang RAG at bakit ito ginagamit ng mga kompanya?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"RAG stands for <span class="keyword">Retrieval-Augmented Generation</span>. Before the model answers, the system searches the company’s documents, retrieves the most relevant parts, and adds them to the prompt. Companies use it because the AI can answer using <span class="keyword">up-to-date, private data</span> without retraining, and the answers can be traced back to sources."</p>
+                    <p class="tl">“Ang RAG ay Retrieval-Augmented Generation. Bago sumagot ang model, hinahanap muna ng system sa mga dokumento ng kompanya ang pinaka-relevant na bahagi at idinadagdag ito sa prompt. Ginagamit ito ng mga kompanya dahil nakakasagot ang AI gamit ang bago at pribadong data nang hindi na kailangang i-retrain, at natutunton ang sagot pabalik sa source.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">RAG vs Fine-tuning — when do you use each?</div>
+                <div class="flashcard-question"><span>RAG vs Fine-tuning — when do you use each?<span class="tl-q">RAG vs Fine-tuning — kailan gagamitin ang bawat isa?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Use <span class="keyword">RAG for knowledge</span> that changes often or needs citations, like policies or product manuals. Use <span class="keyword">fine-tuning for behavior</span>, like a consistent format, tone or a narrow task. RAG is usually cheaper and easier to update, so I would try it first."</p>
+                    <p class="tl">“Gamitin ang RAG para sa kaalamang madalas magbago o kailangan ng citation, tulad ng policies o product manuals. Gamitin ang fine-tuning para sa behavior, tulad ng pare-parehong format, tono, o isang tiyak na gawain. Kadalasang mas mura at mas madaling i-update ang RAG, kaya ito muna ang susubukan ko.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What are embeddings and vector databases?</div>
+                <div class="flashcard-question"><span>What are embeddings and vector databases?<span class="tl-q">Ano ang embeddings at vector database?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"Embeddings convert text into lists of numbers called vectors, where <span class="keyword">similar meanings are close together</span>. A vector database, like pgvector or Pinecone, stores these vectors and quickly finds the most similar ones. This powers <span class="keyword">semantic search</span> and RAG."</p>
+                    <p class="tl">“Ginagawang listahan ng numero na tinatawag na vector ng embeddings ang text, kung saan magkalapit ang magkahawig na kahulugan. Ang vector database, tulad ng pgvector o Pinecone, ay nag-iimbak ng mga vector na ito at mabilis na hinahanap ang pinakamagkahawig. Ito ang nagpapagana sa semantic search at RAG.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What is an AI agent?</div>
+                <div class="flashcard-question"><span>What is an AI agent?<span class="tl-q">Ano ang AI agent?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"An AI agent is an LLM that works in a loop: it <span class="keyword">plans, uses tools</span> such as APIs, search or code, checks the results, and decides the next step until the task is complete. For safety, agents need <span class="keyword">limited permissions and human approval</span> for risky actions."</p>
+                    <p class="tl">“Ang AI agent ay LLM na gumagana sa loop: nagpaplano, gumagamit ng tools tulad ng API, search o code, tinitingnan ang resulta, at nagpapasya ng susunod na hakbang hanggang matapos ang gawain. Para sa kaligtasan, kailangan ng agent ng limitadong permission at pag-apruba ng tao sa mga delikadong aksyon.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">What are the risks of Generative AI and how do you use it responsibly?</div>
+                <div class="flashcard-question"><span>What are the risks of Generative AI and how do you use it responsibly?<span class="tl-q">Ano ang mga panganib ng Generative AI at paano ito ginagamit nang responsable?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"The main risks are <span class="keyword">hallucinations, bias, data privacy leaks, prompt injection and copyright issues</span>. To use it responsibly, I never paste confidential client data into public tools, I <span class="keyword">review and test all AI output</span>, follow company AI policies, and keep a human in the loop for important decisions."</p>
+                    <p class="tl">“Ang mga pangunahing panganib ay hallucination, bias, pag-leak ng pribadong data, prompt injection, at isyu sa copyright. Para magamit ito nang responsable, hindi ako naglalagay ng confidential na data ng client sa public tools, nire-review at tine-test ko ang lahat ng output ng AI, sinusunod ko ang AI policy ng kompanya, at laging may tao sa proseso para sa mahahalagang desisyon.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">How would you add an AI feature to a Laravel or web application?</div>
+                <div class="flashcard-question"><span>How would you add an AI feature to a Laravel or web application?<span class="tl-q">Paano ka magdadagdag ng AI feature sa Laravel o web application?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"I would call the AI model’s API from the <span class="keyword">backend, never from the browser</span>, so the API key stays secret in the <code>.env</code> file. I would stream the response to the UI, validate structured output, add <span class="keyword">rate limiting</span>, and log usage to track cost. For long tasks, I would use Laravel <span class="keyword">Queues and Jobs</span>."</p>
+                    <p class="tl">“Tatawagin ko ang API ng AI model mula sa backend, hindi kailanman mula sa browser, para manatiling sikreto ang API key sa <code>.env</code> file. Isi-stream ko ang response sa UI, iva-validate ang structured output, maglalagay ng rate limiting, at ila-log ang usage para masubaybayan ang gastos. Para sa matatagal na gawain, gagamit ako ng Laravel Queues at Jobs.”</p>
                 </div>
             </div>
 
             <div class="flashcard">
-                <div class="flashcard-question">How do you use AI tools in your own development work?</div>
+                <div class="flashcard-question"><span>How do you use AI tools in your own development work?<span class="tl-q">Paano mo ginagamit ang AI tools sa sarili mong development work?</span></span></div>
                 <div class="flashcard-answer">
                     <p>"I use AI tools like ChatGPT, Claude and GitHub Copilot to <span class="keyword">understand errors, explore approaches and speed up repetitive code</span>. I always read and test what they suggest, because AI can be wrong. I treat AI like a <span class="keyword">pair programmer</span>, not a replacement for understanding the code myself."</p>
+                    <p class="tl">“Gumagamit ako ng AI tools tulad ng ChatGPT, Claude, at GitHub Copilot para maintindihan ang errors, makita ang iba’t ibang approach, at mapabilis ang paulit-ulit na code. Lagi kong binabasa at tine-test ang mga suggestion nila, dahil pwedeng magkamali ang AI. Tinitingnan ko ang AI bilang pair programmer, hindi kapalit ng sarili kong pag-unawa sa code.”</p>
                 </div>
             </div>
         </div>
