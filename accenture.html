@@ -473,6 +473,7 @@
             <li><a href="#part11">Part 11: Algorithms & Complexity</a></li>
             <li><a href="#part12">Part 12: Laravel Framework Core</a></li>
             <li><a href="#part13">Part 13: Generative AI</a></li>
+            <li><a href="#part14">Part 14: Coding Exam (C++)</a></li>
         </ul>
     </aside>
 
@@ -1082,6 +1083,323 @@ php artisan migrate --force</pre>
                 <div class="flashcard-question">How do you use AI tools in your own development work?</div>
                 <div class="flashcard-answer">
                     <p>"I use AI tools like ChatGPT, Claude and GitHub Copilot to <span class="keyword">understand errors, explore approaches and speed up repetitive code</span>. I always read and test what they suggest, because AI can be wrong. I treat AI like a <span class="keyword">pair programmer</span>, not a replacement for understanding the code myself."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART 14 -->
+        <div id="part14" class="section-card">
+            <h2>Part 14 – Technical Coding Exam (C++)</h2>
+            <p>Karaniwang tanong sa coding test ng entry-level. Bawat sagot ay nasa <span class="keyword">C++</span>, may paliwanag sa Tagalog. Sanayin mong isulat ito nang walang kopya, pagkatapos ay ipaliwanag nang malakas sa sarili mo.</p>
+
+            <h3>1. Reverse a String</h3>
+            <p><b>Paliwanag:</b> Gumamit ng dalawang pointer, isa sa simula at isa sa dulo. Pagpalitin ang laman nila hanggang magtagpo sila sa gitna. <span class="keyword">O(n) time, O(1) space</span>.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+string reverseString(string s) {
+    int left = 0, right = (int)s.size() - 1;
+    while (left &lt; right) {
+        swap(s[left], s[right]); // palitan ang simula at dulo
+        left++;
+        right--;
+    }
+    return s;
+}
+
+int main() {
+    cout &lt;&lt; reverseString("Accenture") &lt;&lt; endl; // erutneccA
+    return 0;
+}</pre>
+
+            <h3>2. Palindrome Check</h3>
+            <p><b>Paliwanag:</b> Ang palindrome ay salitang pareho kapag binasa pabalik, gaya ng "level" o "madam". Ikumpara ang unang letra sa huli, ang pangalawa sa pangalawang-huli, at iba pa. Kapag may hindi tugma, <span class="keyword">hindi ito palindrome</span>.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+bool isPalindrome(const string&amp; s) {
+    int left = 0, right = (int)s.size() - 1;
+    while (left &lt; right) {
+        if (s[left] != s[right]) return false;
+        left++;
+        right--;
+    }
+    return true;
+}
+
+int main() {
+    cout &lt;&lt; boolalpha &lt;&lt; isPalindrome("level") &lt;&lt; endl; // true
+    cout &lt;&lt; boolalpha &lt;&lt; isPalindrome("hello") &lt;&lt; endl; // false
+    return 0;
+}</pre>
+
+            <h3>3. FizzBuzz</h3>
+            <p><b>Paliwanag:</b> I-print ang 1 hanggang n. Kapag divisible sa 3 at 5, "FizzBuzz". Kapag sa 3 lang, "Fizz". Kapag sa 5 lang, "Buzz". <span class="keyword">Unahin ang i % 15</span>, kasi kapag nauna ang i % 3, hindi na aabot sa FizzBuzz.</p>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n = 15;
+    for (int i = 1; i &lt;= n; i++) {
+        if (i % 15 == 0)      cout &lt;&lt; "FizzBuzz\n";
+        else if (i % 3 == 0)  cout &lt;&lt; "Fizz\n";
+        else if (i % 5 == 0)  cout &lt;&lt; "Buzz\n";
+        else                  cout &lt;&lt; i &lt;&lt; "\n";
+    }
+    return 0;
+}</pre>
+
+            <h3>4. Factorial (Recursion)</h3>
+            <p><b>Paliwanag:</b> Ang 5! ay 5 × 4 × 3 × 2 × 1 = 120. Tinatawag ng function ang sarili nito na may mas maliit na numero. Ang <span class="keyword">base case</span> ay kapag n ≤ 1, para tumigil at hindi mag-stack overflow. Gumamit ng <code>long long</code> dahil mabilis lumaki ang sagot.</p>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+
+long long factorial(int n) {
+    if (n &lt;= 1) return 1;          // base case
+    return n * factorial(n - 1);   // recursive call
+}
+
+int main() {
+    cout &lt;&lt; factorial(5) &lt;&lt; endl; // 120
+    return 0;
+}</pre>
+
+            <h3>5. Fibonacci Sequence</h3>
+            <p><b>Paliwanag:</b> Bawat numero ay sum ng dalawang nauna: 0, 1, 1, 2, 3, 5, 8. Mas mainam ang <span class="keyword">loop kaysa recursion</span> dito. Ang simpleng recursive version ay O(2ⁿ) kasi paulit-ulit nitong kinukwenta ang parehong numero. Ang loop ay O(n).</p>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n = 10;
+    long long a = 0, b = 1;
+    for (int i = 0; i &lt; n; i++) {
+        cout &lt;&lt; a &lt;&lt; " ";
+        long long next = a + b;
+        a = b;
+        b = next;
+    }
+    cout &lt;&lt; endl; // 0 1 1 2 3 5 8 13 21 34
+    return 0;
+}</pre>
+
+            <h3>6. Prime Number Check</h3>
+            <p><b>Paliwanag:</b> Ang prime ay divisible lang sa 1 at sa sarili nito. Hindi na kailangang i-check lahat hanggang n. Sapat na hanggang <span class="keyword">square root ng n</span> (i * i &lt;= n), kaya O(√n) lang.</p>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+
+bool isPrime(int n) {
+    if (n &lt; 2) return false;
+    for (int i = 2; i * i &lt;= n; i++) {
+        if (n % i == 0) return false;
+    }
+    return true;
+}
+
+int main() {
+    for (int i = 1; i &lt;= 20; i++)
+        if (isPrime(i)) cout &lt;&lt; i &lt;&lt; " ";
+    cout &lt;&lt; endl; // 2 3 5 7 11 13 17 19
+    return 0;
+}</pre>
+
+            <h3>7. Largest and Second Largest in an Array</h3>
+            <p><b>Paliwanag:</b> Isang beses lang dadaanan ang array. Kapag may mas malaki sa <code>first</code>, ililipat ang dating <code>first</code> sa <code>second</code>. Gamitin ang <code>INT_MIN</code> bilang panimula para gumana kahit negative ang laman. <span class="keyword">O(n)</span>, hindi na kailangang i-sort.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;climits&gt;
+using namespace std;
+
+int main() {
+    vector&lt;int&gt; nums = {12, 45, 7, 45, 30, 2};
+    int first = INT_MIN, second = INT_MIN;
+
+    for (int x : nums) {
+        if (x &gt; first) {
+            second = first;
+            first = x;
+        } else if (x &gt; second &amp;&amp; x != first) {
+            second = x;
+        }
+    }
+    cout &lt;&lt; "Largest: " &lt;&lt; first &lt;&lt; endl;         // 45
+    cout &lt;&lt; "Second largest: " &lt;&lt; second &lt;&lt; endl; // 30
+    return 0;
+}</pre>
+
+            <h3>8. Count Vowels</h3>
+            <p><b>Paliwanag:</b> Gawing lowercase ang bawat letra gamit ang <code>tolower()</code>, tapos i-check kung kasama sa "aeiou". Nagbabalik ang <code>find()</code> ng <code>string::npos</code> kapag <span class="keyword">walang nahanap</span>.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;cctype&gt;
+using namespace std;
+
+int countVowels(const string&amp; s) {
+    string vowels = "aeiou";
+    int count = 0;
+    for (char c : s) {
+        if (vowels.find((char)tolower((unsigned char)c)) != string::npos) count++;
+    }
+    return count;
+}
+
+int main() {
+    cout &lt;&lt; countVowels("Accenture Philippines") &lt;&lt; endl; // 8
+    return 0;
+}</pre>
+
+            <h3>9. Swap Two Numbers Without a Temp Variable</h3>
+            <p><b>Paliwanag:</b> Gamit ang dagdag at bawas, maipagpapalit ang dalawang value nang walang pangatlong variable. Sa totoong trabaho, gamitin pa rin ang <code>std::swap()</code> dahil <span class="keyword">mas malinaw at walang overflow risk</span>.</p>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a = 5, b = 10;
+    a = a + b; // a = 15
+    b = a - b; // b = 5
+    a = a - b; // a = 10
+    cout &lt;&lt; "a = " &lt;&lt; a &lt;&lt; ", b = " &lt;&lt; b &lt;&lt; endl; // a = 10, b = 5
+    return 0;
+}</pre>
+
+            <h3>10. Bubble Sort</h3>
+            <p><b>Paliwanag:</b> Paulit-ulit na ikinukumpara ang magkatabing elemento at pinagpapalit kapag mali ang ayos. Sa bawat pass, "lumulutang" ang pinakamalaki papunta sa dulo. Ang <code>swapped</code> flag ay pang-hinto kapag sorted na. <span class="keyword">O(n²)</span> sa worst case.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+void bubbleSort(vector&lt;int&gt;&amp; arr) {
+    int n = arr.size();
+    for (int i = 0; i &lt; n - 1; i++) {
+        bool swapped = false;
+        for (int j = 0; j &lt; n - 1 - i; j++) {
+            if (arr[j] &gt; arr[j + 1]) {
+                swap(arr[j], arr[j + 1]);
+                swapped = true;
+            }
+        }
+        if (!swapped) break; // sorted na, tigil na
+    }
+}
+
+int main() {
+    vector&lt;int&gt; arr = {64, 25, 12, 22, 11};
+    bubbleSort(arr);
+    for (int x : arr) cout &lt;&lt; x &lt;&lt; " ";
+    cout &lt;&lt; endl; // 11 12 22 25 64
+    return 0;
+}</pre>
+
+            <h3>11. Binary Search</h3>
+            <p><b>Paliwanag:</b> Gumagana lang ito sa <span class="keyword">sorted array</span>. Tingnan ang gitna. Kapag mas maliit ang hinahanap, sa kaliwang kalahati maghanap. Kapag mas malaki, sa kanan. Nahahati sa dalawa ang search area bawat ikot, kaya <span class="keyword">O(log n)</span>. Ang <code>low + (high - low) / 2</code> ay pang-iwas sa integer overflow.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int binarySearch(const vector&lt;int&gt;&amp; arr, int target) {
+    int low = 0, high = (int)arr.size() - 1;
+    while (low &lt;= high) {
+        int mid = low + (high - low) / 2;
+        if (arr[mid] == target) return mid;
+        if (arr[mid] &lt; target) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1; // wala sa array
+}
+
+int main() {
+    vector&lt;int&gt; arr = {2, 5, 8, 12, 16, 23, 38};
+    cout &lt;&lt; binarySearch(arr, 23) &lt;&lt; endl; // 5 (index)
+    cout &lt;&lt; binarySearch(arr, 7) &lt;&lt; endl;  // -1
+    return 0;
+}</pre>
+
+            <h3>12. Two Sum (Hash Map)</h3>
+            <p><b>Paliwanag:</b> Hanapin ang dalawang index na ang sum ay katumbas ng target. Ang brute force na dalawang loop ay O(n²). Mas mabilis gamit ang <code>unordered_map</code>: sa bawat numero, tingnan kung nakita na ang <span class="keyword">kapares nito (target − x)</span>. Isang pasada lang, kaya O(n).</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;unordered_map&gt;
+using namespace std;
+
+vector&lt;int&gt; twoSum(const vector&lt;int&gt;&amp; nums, int target) {
+    unordered_map&lt;int, int&gt; seen; // value -&gt; index
+    for (int i = 0; i &lt; (int)nums.size(); i++) {
+        int need = target - nums[i];
+        if (seen.count(need)) return {seen[need], i};
+        seen[nums[i]] = i;
+    }
+    return {}; // walang sagot
+}
+
+int main() {
+    vector&lt;int&gt; nums = {2, 7, 11, 15};
+    vector&lt;int&gt; result = twoSum(nums, 9);
+    if (!result.empty())
+        cout &lt;&lt; result[0] &lt;&lt; ", " &lt;&lt; result[1] &lt;&lt; endl; // 0, 1
+    return 0;
+}</pre>
+
+            <h3>13. OOP sa C++: Class, Inheritance at Polymorphism</h3>
+            <p><b>Paliwanag:</b> Pwedeng i-override ng child class ang <code>virtual</code> function. Kapag tinawag ito gamit ang base pointer, <span class="keyword">ang bersyon ng child ang tatakbo</span>. Iyan ang runtime polymorphism. Laging lagyan ng <code>virtual</code> destructor ang base class para malinis nang tama ang memory.</p>
+<pre>#include &lt;iostream&gt;
+#include &lt;memory&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+class Employee {
+public:
+    Employee(string name) : name(name) {}
+    virtual ~Employee() = default;
+    virtual double salary() const = 0; // pure virtual = abstract class
+    string getName() const { return name; }
+private:
+    string name; // encapsulation
+};
+
+class Developer : public Employee {
+public:
+    using Employee::Employee; // gamitin ang constructor ng parent
+    double salary() const override { return 30000; }
+};
+
+class Manager : public Employee {
+public:
+    using Employee::Employee;
+    double salary() const override { return 60000; }
+};
+
+int main() {
+    vector&lt;unique_ptr&lt;Employee&gt;&gt; team;
+    team.push_back(make_unique&lt;Developer&gt;("Juan"));
+    team.push_back(make_unique&lt;Manager&gt;("Maria"));
+
+    for (const auto&amp; e : team)
+        cout &lt;&lt; e-&gt;getName() &lt;&lt; ": " &lt;&lt; e-&gt;salary() &lt;&lt; endl;
+    // Juan: 30000
+    // Maria: 60000
+    return 0;
+}</pre>
+
+            <div class="flashcard">
+                <div class="flashcard-question">Pointer vs Reference sa C++?</div>
+                <div class="flashcard-answer">
+                    <p>"Ang <span class="keyword">pointer</span> ay variable na naglalaman ng memory address. Pwede itong maging <code>nullptr</code> at pwedeng ilipat sa ibang address. Ang <span class="keyword">reference</span> ay alias o ibang pangalan ng isang existing na variable. Kailangan itong i-initialize agad, hindi pwedeng null, at hindi na mababago kung saan ito nakaturo."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">Stack vs Heap memory?</div>
+                <div class="flashcard-answer">
+                    <p>"Ang <span class="keyword">stack</span> ay para sa local variables. Mabilis ito at kusang nalilinis paglabas ng function. Ang <span class="keyword">heap</span> ay para sa memory na ginawa gamit ang <code>new</code>. Kailangan itong i-<code>delete</code>, kung hindi ay magkakaroon ng memory leak. Sa modern C++, gumagamit ako ng <code>unique_ptr</code> at <code>shared_ptr</code> para kusang malinis ang memory."</p>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-question">Paano ka sasagot kapag hindi mo alam ang solusyon sa coding test?</div>
+                <div class="flashcard-answer">
+                    <p>"Hindi ako mananahimik. Ipapaliwanag ko nang malakas ang iniisip ko. Uunahin ko ang <span class="keyword">brute force na solusyon</span> na gumagana, tapos sasabihin ko ang time complexity nito. Pagkatapos, hahanap ako ng mas mabilis na paraan. Mas mahalaga sa interviewer na makita ang <span class="keyword">paraan ng pag-iisip ko</span> kaysa perpektong sagot agad."</p>
                 </div>
             </div>
         </div>
